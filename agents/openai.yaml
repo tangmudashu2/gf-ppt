@@ -1,0 +1,4 @@
+interface:
+  display_name: "gf ppt"
+  short_description: "把课件做成可编辑的国风平滑演示，让封面图文和分层景物同时拼合"
+  default_prompt: "用 $gf-ppt 按参考视频的拼装方式重做这份课件，保留原稿内容和清晰的简体中文。"
